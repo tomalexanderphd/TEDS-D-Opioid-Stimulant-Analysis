@@ -1,0 +1,4 @@
+Group,Primary_OR,StateFE_OR,StateFE_CI_lower,StateFE_CI_upper,Pct_shift
+Opioid + Cocaine,0.8908,0.9105,0.8962,0.9251,2.2
+Opioid + Meth,1.0359,0.9605,0.9412,0.9803,7.3
+Opioid + Other Stim,0.9515,0.9103,0.8583,0.9654,4.3

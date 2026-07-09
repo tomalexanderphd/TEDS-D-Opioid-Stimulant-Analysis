@@ -1,0 +1,4 @@
+Group,Short_OR,Short_CI_lower,Short_CI_upper,Short_p,Long_OR,Long_CI_lower,Long_CI_upper,Long_p
+Opioid + Cocaine,0.9823,0.8752,1.1025,0.7616,0.8035,0.7287,0.886,0.0
+Opioid + Meth,0.8758,0.6909,1.1102,0.273,1.2014,1.0239,1.4097,0.0245
+Opioid + Other Stim,0.9934,0.8198,1.2037,0.9457,1.0326,0.8581,1.2424,0.7343

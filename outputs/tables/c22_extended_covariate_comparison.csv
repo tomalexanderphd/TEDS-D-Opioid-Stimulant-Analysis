@@ -1,0 +1,4 @@
+Group,Primary_Full_OR,Primary_Full_CI,Primary_Reduced_OR,Primary_Reduced_CI,Extended_OR,Extended_CI,Sample_shift_pct,Covariate_shift_pct,Total_shift_pct
+Opioid + Cocaine,0.8832,"[0.8715, 0.8951]",0.8836,"[0.8710, 0.8964]",0.9007,"[0.8878, 0.9139]",0.0,1.9,2.0
+Opioid + Meth,1.0079,"[0.9906, 1.0254]",1.0156,"[0.9974, 1.0341]",1.027,"[1.0084, 1.0459]",0.8,1.1,1.9
+Opioid + Other Stim,0.9394,"[0.8920, 0.9894]",0.9415,"[0.8912, 0.9947]",0.9393,"[0.8889, 0.9926]",0.2,0.2,0.0

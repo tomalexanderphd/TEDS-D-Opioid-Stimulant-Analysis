@@ -1,0 +1,4 @@
+Group,CC_OR,MICE_OR,MICE_CI_lower,MICE_CI_upper,Pct_shift
+Opioid + Cocaine,0.9034,0.8948,0.8083,0.9905,1.0
+Opioid + Meth,1.0252,0.975,0.824,1.1536,4.9
+Opioid + Other Stim,1.0096,0.9656,0.8334,1.1188,4.4

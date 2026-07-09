@@ -1,0 +1,12 @@
+# Raw TEDS-D data — public SAMHSA files, too large for GitHub (>100MB each)
+data/
+!data/README.md
+
+# Large figure exports (877 MB) — figures are also embedded in the notebook
+outputs/figures/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
