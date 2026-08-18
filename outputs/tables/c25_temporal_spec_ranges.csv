@@ -1,0 +1,4 @@
+Group,OR_min,OR_max,OR_spread,Spec_at_min,Spec_at_max,p_max,All_p_lt_01
+Opioid + Cocaine,0.8174,0.818,0.0006,B,A,0.002359,True
+Opioid + Meth,1.3713,1.3718,0.0005,B,A,0.008507,True
+Opioid + Other Stim,1.0395,1.0409,0.0014,A,B,0.782167,False

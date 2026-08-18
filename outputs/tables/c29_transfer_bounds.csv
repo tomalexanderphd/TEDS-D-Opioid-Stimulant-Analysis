@@ -1,0 +1,7 @@
+Group,Specification,N,Interaction_OR,CI_lower,CI_upper,p_value,Bound_lo,Bound_hi,Crosses_1
+Opioid + Cocaine,Bound 1 (transfers = completions),455495,0.7841,0.6996,0.8788,2.9e-05,0.7841,0.8669,False
+Opioid + Cocaine,Primary (transfers excluded),371335,0.818,0.7186,0.9311,0.002356,0.7841,0.8669,False
+Opioid + Cocaine,Bound 2 (transfers = non-completions),455495,0.8669,0.7259,1.0354,0.115065,0.7841,0.8669,False
+Opioid + Meth,Bound 1 (transfers = completions),455495,1.4368,1.1243,1.8362,0.003779,1.161,1.4368,False
+Opioid + Meth,Primary (transfers excluded),371335,1.3718,1.0848,1.7347,0.008288,1.161,1.4368,False
+Opioid + Meth,Bound 2 (transfers = non-completions),455495,1.161,0.8758,1.539,0.299381,1.161,1.4368,False

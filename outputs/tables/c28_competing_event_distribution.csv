@@ -1,0 +1,46 @@
+Event,REASON_code,Level_type,COUSE_GROUP,Group,DURATION,Setting,N,n_event,Event_pct
+Transferred,4,Cell,0.0,Opioid only,0.0,Short-term residential,152506,25964,17.0249
+Transferred,4,Cell,0.0,Opioid only,1.0,Long-term residential,102823,19986,19.4373
+Transferred,4,Cell,1.0,Opioid + Cocaine,0.0,Short-term residential,66746,9446,14.1522
+Transferred,4,Cell,1.0,Opioid + Cocaine,1.0,Long-term residential,49032,5738,11.7026
+Transferred,4,Cell,2.0,Opioid + Meth,0.0,Short-term residential,36436,8212,22.5381
+Transferred,4,Cell,2.0,Opioid + Meth,1.0,Long-term residential,45875,13422,29.2578
+Transferred,4,Cell,3.0,Opioid + Other Stim,0.0,Short-term residential,3808,972,25.5252
+Transferred,4,Cell,3.0,Opioid + Other Stim,1.0,Long-term residential,1805,420,23.2687
+Transferred,4,Marginal_group,0.0,Opioid only,,All settings,255329,45950,17.9964
+Transferred,4,Marginal_group,1.0,Opioid + Cocaine,,All settings,115778,15184,13.1148
+Transferred,4,Marginal_group,2.0,Opioid + Meth,,All settings,82311,21634,26.2832
+Transferred,4,Marginal_group,3.0,Opioid + Other Stim,,All settings,5613,1392,24.7996
+Transferred,4,Marginal_duration,,All groups,0.0,Short-term residential,259496,44594,17.1849
+Transferred,4,Marginal_duration,,All groups,1.0,Long-term residential,199535,39566,19.8291
+Transferred,4,Overall,,All groups,,All settings,459031,84160,18.3343
+Incarcerated,5,Cell,0.0,Opioid only,0.0,Short-term residential,152506,405,0.2656
+Incarcerated,5,Cell,0.0,Opioid only,1.0,Long-term residential,102823,1220,1.1865
+Incarcerated,5,Cell,1.0,Opioid + Cocaine,0.0,Short-term residential,66746,185,0.2772
+Incarcerated,5,Cell,1.0,Opioid + Cocaine,1.0,Long-term residential,49032,733,1.4949
+Incarcerated,5,Cell,2.0,Opioid + Meth,0.0,Short-term residential,36436,189,0.5187
+Incarcerated,5,Cell,2.0,Opioid + Meth,1.0,Long-term residential,45875,381,0.8305
+Incarcerated,5,Cell,3.0,Opioid + Other Stim,0.0,Short-term residential,3808,11,0.2889
+Incarcerated,5,Cell,3.0,Opioid + Other Stim,1.0,Long-term residential,1805,32,1.7729
+Incarcerated,5,Marginal_group,0.0,Opioid only,,All settings,255329,1625,0.6364
+Incarcerated,5,Marginal_group,1.0,Opioid + Cocaine,,All settings,115778,918,0.7929
+Incarcerated,5,Marginal_group,2.0,Opioid + Meth,,All settings,82311,570,0.6925
+Incarcerated,5,Marginal_group,3.0,Opioid + Other Stim,,All settings,5613,43,0.7661
+Incarcerated,5,Marginal_duration,,All groups,0.0,Short-term residential,259496,790,0.3044
+Incarcerated,5,Marginal_duration,,All groups,1.0,Long-term residential,199535,2366,1.1858
+Incarcerated,5,Overall,,All groups,,All settings,459031,3156,0.6875
+Death,6,Cell,0.0,Opioid only,0.0,Short-term residential,152506,54,0.0354
+Death,6,Cell,0.0,Opioid only,1.0,Long-term residential,102823,157,0.1527
+Death,6,Cell,1.0,Opioid + Cocaine,0.0,Short-term residential,66746,27,0.0405
+Death,6,Cell,1.0,Opioid + Cocaine,1.0,Long-term residential,49032,77,0.157
+Death,6,Cell,2.0,Opioid + Meth,0.0,Short-term residential,36436,17,0.0467
+Death,6,Cell,2.0,Opioid + Meth,1.0,Long-term residential,45875,45,0.0981
+Death,6,Cell,3.0,Opioid + Other Stim,0.0,Short-term residential,3808,0,0.0
+Death,6,Cell,3.0,Opioid + Other Stim,1.0,Long-term residential,1805,3,0.1662
+Death,6,Marginal_group,0.0,Opioid only,,All settings,255329,211,0.0826
+Death,6,Marginal_group,1.0,Opioid + Cocaine,,All settings,115778,104,0.0898
+Death,6,Marginal_group,2.0,Opioid + Meth,,All settings,82311,62,0.0753
+Death,6,Marginal_group,3.0,Opioid + Other Stim,,All settings,5613,3,0.0534
+Death,6,Marginal_duration,,All groups,0.0,Short-term residential,259496,98,0.0378
+Death,6,Marginal_duration,,All groups,1.0,Long-term residential,199535,282,0.1413
+Death,6,Overall,,All groups,,All settings,459031,380,0.0828

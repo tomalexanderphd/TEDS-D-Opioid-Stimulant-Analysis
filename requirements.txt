@@ -1,0 +1,47 @@
+# TEDS-D opioid-stimulant residential co-use analysis
+# Exact versions used for the published run. Python 3.12.6.
+#
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# NOTE: R is also required and is NOT installable via pip. See "R dependency" below.
+
+# Core analysis
+pandas==2.3.3
+numpy==2.4.0
+statsmodels==0.14.6
+scipy==1.16.3
+patsy==1.0.2
+
+# Multiple imputation (Chunks 17, 23)
+scikit-learn==1.8.0
+
+# Figures
+matplotlib==3.10.8
+missingno==0.5.2
+
+# I/O — .xlsx table exports and .parquet analytic sample
+openpyxl==3.1.5
+pyarrow==22.0.0
+
+# Notebook environment
+jupyter
+ipykernel
+
+# ─────────────────────────────────────────────────────────────────────────────
+# R dependency (not pip-installable — install separately)
+#
+#   R 4.5.2 (2025-10-31)
+#   car 3.1.5
+#
+# Used only by Chunk 14, which shells out to `Rscript` to compute generalized
+# variance inflation factors (GVIF) via car::vif, writing
+# outputs/tables/gvif_results_residential.csv.
+#
+# Install R from https://cran.r-project.org, then:
+#   Rscript -e 'install.packages("car", repos="https://cloud.r-project.org")'
+#
+# `Rscript` must be on PATH. If it is absent, Chunk 14 reports a non-zero return
+# code and the GVIF table is not regenerated; every other chunk still runs, and
+# Chunk 27 will read the committed gvif_results_residential.csv.
+# ─────────────────────────────────────────────────────────────────────────────

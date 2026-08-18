@@ -1,0 +1,9 @@
+COUSE_GROUP,DURATION,N,n_comp,rate,Group,Setting,rate_pct
+0,0,126083,74070,0.5874701585463544,Opioid only,Short-term residential,58.747
+0,1,81460,40789,0.5007242818561257,Opioid only,Long-term residential,50.0724
+1,0,57088,33137,0.5804547365470852,Opioid + Cocaine,Short-term residential,58.0455
+1,1,42484,18993,0.447062423500612,Opioid + Cocaine,Long-term residential,44.7062
+2,0,28018,15312,0.5465058176886287,Opioid + Meth,Short-term residential,54.6506
+2,1,32027,17574,0.5487245136915727,Opioid + Meth,Long-term residential,54.8725
+3,0,2825,1600,0.5663716814159292,Opioid + Other Stim,Short-term residential,56.6372
+3,1,1350,684,0.5066666666666667,Opioid + Other Stim,Long-term residential,50.6667
